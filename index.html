@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ananya Sinha | Portfolio</title>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Background -->
+  <div class="background"></div>
+
+  <!-- Subtle particles -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h2 class="logo">ANANYA SINHA</h2>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+
+    <div class="hero-left">
+      <h1 class="title">Hi, I'm <span>Ananya Sinha</span></h1>
+      <p class="subtitle">
+        Full Stack Developer • Backend Engineer • Cloud & DevOps
+      </p>
+
+      <div class="btn-row">
+        <button class="neon-btn" id="resumeBtn">Download Resume</button>
+        <button class="neon-btn primary" id="hireBtn">Hire Me</button>
+      </div>
+    </div>
+
+    <aside class="hero-right">
+      <div class="glass-card profile-card">
+        <h3>Contact</h3>
+        <p><strong>Email:</strong> 2200033092cser@gmail.com</p>
+        <p><strong>GitHub:</strong> ananya16</p>
+        <p><strong>LinkedIn:</strong> ananya16</p>
+        <p><strong>Phone:</strong> +91-9546761979</p>
+      </div>
+
+      <div class="glass-card load-card">
+        <p>Portfolio Loading...</p>
+        <div class="progress">
+          <div class="progress-bar"></div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Floating shapes -->
+    <div class="floating-shapes">
+      <div class="shape float" style="--size:70px; --left:10%; --top:25%; --color:#7AF5E6;"></div>
+      <div class="shape float" style="--size:50px; --left:75%; --top:15%; --color:#6AC7FF;"></div>
+      <div class="shape float" style="--size:90px; --left:82%; --top:60%; --color:#9B7BFF;"></div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <h2 class="section-title">Skills</h2>
+
+    <div class="glass-grid">
+
+      <div class="glass-box">
+        <h3>Languages</h3>
+        <p>Java, Python, C, C++, JavaScript</p>
+      </div>
+
+      <div class="glass-box">
+        <h3>Backend / Full Stack</h3>
+        <p>Spring Boot, Microservices, REST APIs, Node.js, Express.js, React.js, MERN</p>
+      </div>
+
+      <div class="glass-box">
+        <h3>Cloud / DevOps</h3>
+        <p>AWS, GCP, Azure, Docker, Git, CI/CD</p>
+      </div>
+
+      <div class="glass-box">
+        <h3>AI / ML</h3>
+        <p>TensorFlow, scikit-learn, NumPy, Pandas</p>
+      </div>
+
+      <div class="glass-box">
+        <h3>Databases</h3>
+        <p>MongoDB, MySQL, PostgreSQL</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <h2 class="section-title">Experience</h2>
+
+    <div class="glass-box full">
+      <h3>Freelance Full Stack Developer (Nov 2024 – Present)</h3>
+      <ul>
+        <li>Developed scalable donation platform → increased conversions by 30%.</li>
+        <li>Optimized backend performance → 40% faster load speed.</li>
+        <li>Integrated secure payment APIs + encryption.</li>
+        <li>Implemented CI/CD pipelines & cloud monitoring.</li>
+        <li>Enhanced system reliability using logs + automation.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project-grid">
+
+      <div class="project-card glass-card">
+        <h3>MERN-Project-CLI</h3>
+        <p>Automates MERN setup → reduced setup time from 20 mins to 2 mins.</p>
+      </div>
+
+      <div class="project-card glass-card">
+        <h3>Real Estate Management System</h3>
+        <p>MERN + JWT → improved throughput by 50%, reduced DB latency by 70%.</p>
+      </div>
+
+      <div class="project-card glass-card">
+        <h3>Tourist Stay Hub</h3>
+        <p>Spring Boot + React → 40% performance increase, strong authentication.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2 class="section-title">Contact Me</h2>
+
+    <div class="glass-box">
+      <p><strong>Email:</strong> 2200033092cser@gmail.com</p>
+      <p><strong>GitHub:</strong> ananya16</p>
+      <p><strong>LinkedIn:</strong> ananya16</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Ananya Sinha</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
